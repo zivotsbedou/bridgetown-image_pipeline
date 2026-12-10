@@ -1,0 +1,16 @@
+[tools]
+ruby = "4.0.10"
+
+[env]
+RUBYOPT = "-EUTF-8"
+
+[settings.ruby]
+compile = false
+
+[tasks.setup]
+description = "Install Ruby, gems and Sharp"
+run = ["bundle install", "bundle exec bun install --frozen-lockfile"]
+
+[tasks.test]
+description = "Run the test suite"
+run = "bundle exec rake test"

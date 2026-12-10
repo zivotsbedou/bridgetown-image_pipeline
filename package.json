@@ -1,0 +1,8 @@
+{
+  "name": "bridgetown-image_pipeline-test",
+  "private": true,
+  "description": "Sharp for the test suite. Sites using the gem add sharp to their own package.json.",
+  "devDependencies": {
+    "sharp": "0.35.3"
+  }
+}
